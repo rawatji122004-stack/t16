@@ -1,0 +1,1530 @@
+{
+  "tool_id": "money_tool_07",
+  "tool_name": "Market & Wealth Intelligence",
+  "version": "premium",
+  "purpose": "Explain market, inflation, savings, and wealth concepts in simple language so users make wiser decisions.",
+  "input_fields": [
+    "income_level",
+    "savings_rate",
+    "investment_experience",
+    "main_confusion",
+    "goal_timeline"
+  ],
+  "output_sections": [
+    "concept_explanation",
+    "real_life_meaning",
+    "what_to_do",
+    "what_to_avoid",
+    "confidence_level"
+  ],
+  "topics": [
+    {
+      "topic_id": "mwi_988a18035b",
+      "topic": "inflation",
+      "simple_explanation": "Prices rise over time, so idle money may lose purchasing power.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_73e78c7325",
+      "topic": "real_return",
+      "simple_explanation": "Real return means return after inflation and costs.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_cb5af976c5",
+      "topic": "salary_vs_savings",
+      "simple_explanation": "Higher salary helps, but uncontrolled lifestyle can still keep a person poor.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_c8dc01a2ef",
+      "topic": "compounding",
+      "simple_explanation": "Money can grow faster over long periods when returns are reinvested and withdrawals are controlled.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_806e81add3",
+      "topic": "asset_classes",
+      "simple_explanation": "Different assets behave differently; the right mix depends on goals and risk.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_3c3ad6ec53",
+      "topic": "risk_cycles",
+      "simple_explanation": "Markets move in cycles; panic buying and panic selling hurt beginners.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_574748f36a",
+      "topic": "market_crashes",
+      "simple_explanation": "Crashes are normal in risky assets; short-term money should not depend on them.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_ba65a88a3d",
+      "topic": "interest_rates",
+      "simple_explanation": "Rates affect loans, deposits, bonds, and sometimes market sentiment.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_9a8375f717",
+      "topic": "tax_awareness",
+      "simple_explanation": "Tax can reduce final returns; basic awareness prevents surprises.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    },
+    {
+      "topic_id": "mwi_85d9b630b6",
+      "topic": "wealth_behaviour",
+      "simple_explanation": "Discipline, patience, and avoiding bad debt often matter more than clever tips.",
+      "why_user_should_care": "This concept helps the user avoid emotional decisions and understand money beyond monthly salary.",
+      "beginner_example": "A person saving ₹1,000 monthly consistently may build more confidence than someone waiting for a perfect investment.",
+      "practical_action": [
+        "Compare choices after inflation, not only headline return.",
+        "Do not move all money based on news headlines.",
+        "Keep short-term money safe and long-term money planned.",
+        "Review financial behaviour, not just product returns."
+      ],
+      "dangerous_misunderstanding": [
+        "High return means safe",
+        "Past return guarantees future return",
+        "A famous person recommending something makes it suitable",
+        "Market news should control every monthly decision"
+      ]
+    }
+  ],
+  "wealth_principles": [
+    "Income is the starting point; behaviour decides progress.",
+    "Savings rate matters before product selection.",
+    "Emergency money and investment money are different.",
+    "Compounding needs time and consistency.",
+    "Risk is not bad, but unmanaged risk is dangerous.",
+    "A simple plan followed for years beats a complex plan abandoned in weeks."
+  ],
+  "premium_education": "Adds more macro concepts, behavioral finance, market cycle warnings, and wealth-building interpretations.",
+  "compliance": {
+    "safety_note": "This tool provides financial education and planning frameworks, not personalized investment, tax, legal, or securities advice. Users should verify details with regulated professionals before making major decisions.",
+    "no_claims": [
+      "No guaranteed returns",
+      "No buy/sell calls",
+      "No promise of job, wealth, profit, or market performance",
+      "No replacement for a qualified financial adviser"
+    ]
+  },
+  "deep_content_library": [
+    {
+      "module_id": "lib_4a7918d9c8",
+      "topic": "income tracking",
+      "why_it_matters": "Income Tracking matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, income tracking should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for income tracking.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that income tracking is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_2a9dd451d8",
+      "topic": "expense leak audit",
+      "why_it_matters": "Expense Leak Audit matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, expense leak audit should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for expense leak audit.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that expense leak audit is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_61f0427578",
+      "topic": "family support planning",
+      "why_it_matters": "Family Support Planning matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, family support planning should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for family support planning.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that family support planning is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_892301454b",
+      "topic": "emergency fund building",
+      "why_it_matters": "Emergency Fund Building matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, emergency fund building should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for emergency fund building.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that emergency fund building is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_0c47e0e982",
+      "topic": "debt safety",
+      "why_it_matters": "Debt Safety matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, debt safety should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for debt safety.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that debt safety is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_511a297566",
+      "topic": "bank account separation",
+      "why_it_matters": "Bank Account Separation matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, bank account separation should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for bank account separation.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that bank account separation is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_484d91a3fe",
+      "topic": "UPI spending control",
+      "why_it_matters": "Upi Spending Control matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, UPI spending control should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for UPI spending control.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that UPI spending control is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_e7a1bd4fca",
+      "topic": "financial goal setting",
+      "why_it_matters": "Financial Goal Setting matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, financial goal setting should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for financial goal setting.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that financial goal setting is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_db78dcaa49",
+      "topic": "risk capacity",
+      "why_it_matters": "Risk Capacity matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, risk capacity should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for risk capacity.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that risk capacity is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_d5797f9112",
+      "topic": "investment basics",
+      "why_it_matters": "Investment Basics matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, investment basics should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for investment basics.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that investment basics is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_69ead5b893",
+      "topic": "insurance awareness",
+      "why_it_matters": "Insurance Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, insurance awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for insurance awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that insurance awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_711289f4c5",
+      "topic": "tax awareness",
+      "why_it_matters": "Tax Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, tax awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for tax awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that tax awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_378b992d55",
+      "topic": "salary increase discipline",
+      "why_it_matters": "Salary Increase Discipline matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, salary increase discipline should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for salary increase discipline.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that salary increase discipline is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_124cf4fad9",
+      "topic": "freelance income smoothing",
+      "why_it_matters": "Freelance Income Smoothing matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, freelance income smoothing should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for freelance income smoothing.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that freelance income smoothing is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_533be17df3",
+      "topic": "inflation understanding",
+      "why_it_matters": "Inflation Understanding matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, inflation understanding should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for inflation understanding.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that inflation understanding is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_f6af347fb1",
+      "topic": "fraud avoidance",
+      "why_it_matters": "Fraud Avoidance matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, fraud avoidance should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for fraud avoidance.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that fraud avoidance is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_9be26bc588",
+      "topic": "behavioral money habits",
+      "why_it_matters": "Behavioral Money Habits matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, behavioral money habits should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for behavioral money habits.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that behavioral money habits is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_992acda668",
+      "topic": "monthly review",
+      "why_it_matters": "Monthly Review matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, monthly review should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for monthly review.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that monthly review is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_daf5e9cdba",
+      "topic": "cash buffer design",
+      "why_it_matters": "Cash Buffer Design matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, cash buffer design should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for cash buffer design.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that cash buffer design is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_23762e82e7",
+      "topic": "goal buckets",
+      "why_it_matters": "Goal Buckets matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, goal buckets should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for goal buckets.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that goal buckets is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_ec05c843cc",
+      "topic": "asset allocation basics",
+      "why_it_matters": "Asset Allocation Basics matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, asset allocation basics should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for asset allocation basics.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that asset allocation basics is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_1cd6caa95e",
+      "topic": "market volatility",
+      "why_it_matters": "Market Volatility matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, market volatility should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for market volatility.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that market volatility is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_6c171af597",
+      "topic": "retirement thinking",
+      "why_it_matters": "Retirement Thinking matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, retirement thinking should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for retirement thinking.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that retirement thinking is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_ba1085e0b2",
+      "topic": "financial confidence",
+      "why_it_matters": "Financial Confidence matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, financial confidence should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for financial confidence.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that financial confidence is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    }
+  ],
+  "plain_english_templates": [
+    {
+      "template_id": "tpl_935368528e",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_7e0fd1de08",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_9b715a9550",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_820cb7667b",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_ae86d535a6",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_557856fa2d",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_8ef1fdb699",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_659be3215d",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_be9f2e607f",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_3e2fecc4d4",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_947f9383b0",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_71690d86ac",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_9b20847973",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_f36bdd77e7",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_07e58641b1",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_c3e454b92c",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_8a2bd852fd",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_7d73dce109",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_d703924bd8",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_815b80b205",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_2524a0b752",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_912163b7b2",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_61d5c03a3f",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_cf047444ed",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_db8a61e333",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_c42de3a82e",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_6d15cc2a07",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_eae379d8a3",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_306d245117",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0dab5780b5",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    }
+  ],
+  "quality_rules": {
+    "clarity": "Every output should be understandable by a user with no finance background.",
+    "depth": "The tool should include enough context to feel complete, but it should not dump unnecessary theory.",
+    "safety": "Avoid specific securities recommendations, guaranteed returns, and pressure-based investing.",
+    "local_relevance": "Use India-friendly examples such as salary, rent, family support, UPI spending, EMI, FD, RD, PPF, EPF, SIP, and mutual funds.",
+    "non_confusing_structure": "Give a first-view summary, then deeper explanation, then action steps."
+  },
+  "example_outputs": [
+    {
+      "income": "₹10,000",
+      "first_view_summary": "For a user earning ₹10,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹15,000",
+      "first_view_summary": "For a user earning ₹15,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹25,000",
+      "first_view_summary": "For a user earning ₹25,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹50,000",
+      "first_view_summary": "For a user earning ₹50,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹1,00,000",
+      "first_view_summary": "For a user earning ₹1,00,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    }
+  ],
+  "premium_real_life_case_library": [
+    {
+      "premium_case_id": "premcase_cea9bd6271",
+      "user_situation": "low income beginner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a low income beginner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_b54415fef5",
+      "user_situation": "family-dependent earner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a family-dependent earner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_4270015a62",
+      "user_situation": "debt-stressed user",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a debt-stressed user, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_b7207514b5",
+      "user_situation": "first salaried employee",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a first salaried employee, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_202c3812b7",
+      "user_situation": "freelancer with unstable income",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a freelancer with unstable income, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_2ec83b8536",
+      "user_situation": "married household planner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a married household planner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_f35a32f677",
+      "user_situation": "parent planning education",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a parent planning education, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_9c4a656673",
+      "user_situation": "metro renter with high expenses",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a metro renter with high expenses, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_0784594c15",
+      "user_situation": "small-town saver",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a small-town saver, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_1e1117c1e4",
+      "user_situation": "new investor after watching social media",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a new investor after watching social media, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_633eb16d57",
+      "user_situation": "user with credit card rollover",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with credit card rollover, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_5cfbd6ace4",
+      "user_situation": "user preparing for a large purchase",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user preparing for a large purchase, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_c9d557b2cd",
+      "user_situation": "salary hike user",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a salary hike user, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_09739698ab",
+      "user_situation": "user afraid of market crash",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user afraid of market crash, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_13266323fc",
+      "user_situation": "user chasing high returns",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user chasing high returns, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_c1ec23ca10",
+      "user_situation": "user with no emergency fund",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with no emergency fund, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_3bc31e7cec",
+      "user_situation": "user confused between FD and SIP",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user confused between FD and SIP, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_89bee8f39e",
+      "user_situation": "user deciding insurance vs investment",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user deciding insurance vs investment, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_97c42a2a95",
+      "user_situation": "user with multiple goals",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with multiple goals, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_24b051b965",
+      "user_situation": "user who spends through UPI without tracking",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user who spends through UPI without tracking, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    }
+  ],
+  "advanced_clarity_layers": {
+    "first_view": "One clear answer in 5–7 lines so the user is not overwhelmed.",
+    "deep_view": "Detailed reasoning, trade-offs, warnings, and alternatives.",
+    "action_view": "Concrete steps for 7 days, 30 days, 90 days, and 12 months.",
+    "review_view": "How the user should review progress without obsessing daily."
+  },
+  "additional_depth_checks": [
+    {
+      "check_id": "boost_935368528e",
+      "title": "Depth check layer 1",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    },
+    {
+      "check_id": "boost_7e0fd1de08",
+      "title": "Depth check layer 2",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    },
+    {
+      "check_id": "boost_9b715a9550",
+      "title": "Depth check layer 3",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    },
+    {
+      "check_id": "boost_820cb7667b",
+      "title": "Depth check layer 4",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    },
+    {
+      "check_id": "boost_ae86d535a6",
+      "title": "Depth check layer 5",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    },
+    {
+      "check_id": "boost_557856fa2d",
+      "title": "Depth check layer 6",
+      "purpose": "Ensure the tool feels complete, practical, and trustworthy without overwhelming the user.",
+      "questions": [
+        "What is the user's current money pressure?",
+        "What should be solved before investing?",
+        "What is the safest next action?",
+        "What mistake is most likely right now?",
+        "How can the answer stay simple but not shallow?"
+      ],
+      "output_standard": "The answer should combine explanation, decision logic, examples, warning signs, and next steps. It should feel like a clear financial education product, not a thin prompt response."
+    }
+  ]
+}

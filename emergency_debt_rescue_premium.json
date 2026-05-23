@@ -1,0 +1,2522 @@
+{
+  "tool_id": "money_tool_03",
+  "tool_name": "Emergency + Debt Rescue Planner",
+  "version": "premium",
+  "purpose": "Help users survive financial shocks, escape debt pressure, and build a safe emergency buffer.",
+  "input_fields": [
+    "monthly_income",
+    "essential_expenses",
+    "debt_type",
+    "outstanding_balance",
+    "emi",
+    "interest_rate_if_known",
+    "missed_payments",
+    "income_stability"
+  ],
+  "output_sections": [
+    "risk_level",
+    "emergency_target",
+    "debt_priority",
+    "repayment_strategy",
+    "do_not_do_list",
+    "recovery_timeline"
+  ],
+  "core_principle": "Emergency fund and debt control come before return chasing.",
+  "cases": [
+    {
+      "case_id": "edr_d04c40739f",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_dcfd1115e8",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_a5ad31f49e",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_fa281a10ba",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_7f96f35197",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_f9a11e4a4f",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_885f6d71b7",
+      "income_bracket": "₹0–₹10,000",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_23dde6a571",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_445e32018d",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_e0a3893464",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_aa7a057a09",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_fd0fa2d4a9",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_04c0bed8d5",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_15800b55b5",
+      "income_bracket": "₹10,001–₹20,000",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_e4e9a10149",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_7a58b6c3b2",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_b74cbdc861",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_36aaff5c1a",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_fc26aebd28",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_2805ddf9bb",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_1f6b92ec19",
+      "income_bracket": "₹20,001–₹35,000",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_59f2661799",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_9cb4fa2cd7",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_f67d0d5028",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_d4b4922351",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_34978eb7e8",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_bfd873a160",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_86616417ce",
+      "income_bracket": "₹35,001–₹60,000",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_0da235ccf1",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_9b78c0e435",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_a33c8d58ab",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_78145649f5",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_135a25e31e",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_627dc1e4b5",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_31c4c48e2a",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_ef9bdcb88d",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "credit_card_rollover",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_03f647fc23",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "personal_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_d06f314ae5",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "buy_now_pay_later",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_b1ef07889f",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "loan_app",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_cc4d91b66e",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "family_borrowing",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_192fbdca86",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "education_loan",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    },
+    {
+      "case_id": "edr_4f70d00c43",
+      "income_bracket": "₹1,00,000+",
+      "debt_type": "vehicle_emi",
+      "risk_level_logic": {
+        "low": "EMI is manageable, savings still possible, no missed payments.",
+        "medium": "Payments are creating stress but there is still monthly control.",
+        "high": "Borrowing is used to pay borrowing, minimum payments are repeated, or threats/penalties are rising."
+      },
+      "emergency_fund_target": {
+        "starter": "₹1,000–₹10,000 depending on income; the first goal is to stop panic borrowing.",
+        "basic": "One month of essential expenses.",
+        "stable": "Three to six months of essential expenses after debt pressure reduces.",
+        "premium_note": "Irregular income users should target a larger cash buffer before aggressive investing."
+      },
+      "debt_rescue_order": [
+        "Stop adding new high-interest debt.",
+        "List every debt with balance, EMI, due date, interest, and penalty risk.",
+        "Pay minimums to avoid penalties, then attack the highest-cost or most dangerous debt.",
+        "Negotiate, restructure, or seek help if repayment is impossible.",
+        "Restart investing only after dangerous debt is controlled."
+      ],
+      "user_friendly_explanation": "The first win is not becoming rich. The first win is stopping the money bleeding.",
+      "avoid": [
+        "Taking a new loan to look financially normal",
+        "Investing while credit card debt grows",
+        "Ignoring due dates",
+        "Using informal loans without a repayment plan"
+      ]
+    }
+  ],
+  "repayment_methods": {
+    "avalanche": "Pay highest interest debt first when the user can stay disciplined.",
+    "snowball": "Pay smallest balance first when the user needs psychological momentum.",
+    "hybrid": "Protect due dates first, then combine cost and emotional pressure."
+  },
+  "premium_depth": "Adds irregular income, family debt, loan app risk, psychological pressure, and safer repayment sequencing.",
+  "compliance": {
+    "safety_note": "This tool provides financial education and planning frameworks, not personalized investment, tax, legal, or securities advice. Users should verify details with regulated professionals before making major decisions.",
+    "no_claims": [
+      "No guaranteed returns",
+      "No buy/sell calls",
+      "No promise of job, wealth, profit, or market performance",
+      "No replacement for a qualified financial adviser"
+    ]
+  },
+  "deep_content_library": [
+    {
+      "module_id": "lib_4a7918d9c8",
+      "topic": "income tracking",
+      "why_it_matters": "Income Tracking matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, income tracking should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for income tracking.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that income tracking is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_2a9dd451d8",
+      "topic": "expense leak audit",
+      "why_it_matters": "Expense Leak Audit matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, expense leak audit should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for expense leak audit.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that expense leak audit is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_61f0427578",
+      "topic": "family support planning",
+      "why_it_matters": "Family Support Planning matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, family support planning should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for family support planning.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that family support planning is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_892301454b",
+      "topic": "emergency fund building",
+      "why_it_matters": "Emergency Fund Building matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, emergency fund building should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for emergency fund building.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that emergency fund building is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_0c47e0e982",
+      "topic": "debt safety",
+      "why_it_matters": "Debt Safety matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, debt safety should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for debt safety.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that debt safety is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_511a297566",
+      "topic": "bank account separation",
+      "why_it_matters": "Bank Account Separation matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, bank account separation should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for bank account separation.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that bank account separation is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_484d91a3fe",
+      "topic": "UPI spending control",
+      "why_it_matters": "Upi Spending Control matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, UPI spending control should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for UPI spending control.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that UPI spending control is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_e7a1bd4fca",
+      "topic": "financial goal setting",
+      "why_it_matters": "Financial Goal Setting matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, financial goal setting should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for financial goal setting.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that financial goal setting is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_db78dcaa49",
+      "topic": "risk capacity",
+      "why_it_matters": "Risk Capacity matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, risk capacity should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for risk capacity.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that risk capacity is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_d5797f9112",
+      "topic": "investment basics",
+      "why_it_matters": "Investment Basics matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, investment basics should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for investment basics.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that investment basics is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_69ead5b893",
+      "topic": "insurance awareness",
+      "why_it_matters": "Insurance Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, insurance awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for insurance awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that insurance awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_711289f4c5",
+      "topic": "tax awareness",
+      "why_it_matters": "Tax Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, tax awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for tax awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that tax awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_378b992d55",
+      "topic": "salary increase discipline",
+      "why_it_matters": "Salary Increase Discipline matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, salary increase discipline should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for salary increase discipline.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that salary increase discipline is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_124cf4fad9",
+      "topic": "freelance income smoothing",
+      "why_it_matters": "Freelance Income Smoothing matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, freelance income smoothing should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for freelance income smoothing.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that freelance income smoothing is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_533be17df3",
+      "topic": "inflation understanding",
+      "why_it_matters": "Inflation Understanding matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, inflation understanding should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for inflation understanding.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that inflation understanding is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_f6af347fb1",
+      "topic": "fraud avoidance",
+      "why_it_matters": "Fraud Avoidance matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, fraud avoidance should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for fraud avoidance.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that fraud avoidance is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_9be26bc588",
+      "topic": "behavioral money habits",
+      "why_it_matters": "Behavioral Money Habits matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, behavioral money habits should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for behavioral money habits.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that behavioral money habits is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_992acda668",
+      "topic": "monthly review",
+      "why_it_matters": "Monthly Review matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, monthly review should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for monthly review.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that monthly review is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_daf5e9cdba",
+      "topic": "cash buffer design",
+      "why_it_matters": "Cash Buffer Design matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, cash buffer design should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for cash buffer design.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that cash buffer design is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_23762e82e7",
+      "topic": "goal buckets",
+      "why_it_matters": "Goal Buckets matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, goal buckets should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for goal buckets.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that goal buckets is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_ec05c843cc",
+      "topic": "asset allocation basics",
+      "why_it_matters": "Asset Allocation Basics matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, asset allocation basics should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for asset allocation basics.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that asset allocation basics is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_1cd6caa95e",
+      "topic": "market volatility",
+      "why_it_matters": "Market Volatility matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, market volatility should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for market volatility.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that market volatility is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_6c171af597",
+      "topic": "retirement thinking",
+      "why_it_matters": "Retirement Thinking matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, retirement thinking should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for retirement thinking.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that retirement thinking is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_ba1085e0b2",
+      "topic": "financial confidence",
+      "why_it_matters": "Financial Confidence matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, financial confidence should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for financial confidence.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that financial confidence is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    }
+  ],
+  "plain_english_templates": [
+    {
+      "template_id": "tpl_5ab706e354",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_68f769e9e0",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_3894921aa2",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0f1fcdb644",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_f646c557b4",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_33665234b0",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_8e600fbc20",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_47af076167",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_aaecefd7e8",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_96b7b9ba29",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_f460039b21",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0f31985c99",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_d15a50b64f",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_5cad68c181",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_e1fb3daad1",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_2970a48eb7",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_4b646bc189",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_2539395db0",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_fb65989a9d",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_e4f1347338",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_630c15dd56",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_674dabb1f2",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_9621de0e06",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_274fe80705",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_987056c24b",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0fcea87826",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_684c603e7a",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_532d8ec854",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_f44cc5f361",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_8820eddce1",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    }
+  ],
+  "quality_rules": {
+    "clarity": "Every output should be understandable by a user with no finance background.",
+    "depth": "The tool should include enough context to feel complete, but it should not dump unnecessary theory.",
+    "safety": "Avoid specific securities recommendations, guaranteed returns, and pressure-based investing.",
+    "local_relevance": "Use India-friendly examples such as salary, rent, family support, UPI spending, EMI, FD, RD, PPF, EPF, SIP, and mutual funds.",
+    "non_confusing_structure": "Give a first-view summary, then deeper explanation, then action steps."
+  },
+  "example_outputs": [
+    {
+      "income": "₹10,000",
+      "first_view_summary": "For a user earning ₹10,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹15,000",
+      "first_view_summary": "For a user earning ₹15,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹25,000",
+      "first_view_summary": "For a user earning ₹25,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹50,000",
+      "first_view_summary": "For a user earning ₹50,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹1,00,000",
+      "first_view_summary": "For a user earning ₹1,00,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    }
+  ],
+  "premium_real_life_case_library": [
+    {
+      "premium_case_id": "premcase_e768405ec8",
+      "user_situation": "low income beginner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a low income beginner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_4321315c8d",
+      "user_situation": "family-dependent earner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a family-dependent earner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_2938f46be2",
+      "user_situation": "debt-stressed user",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a debt-stressed user, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_c44ec7014e",
+      "user_situation": "first salaried employee",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a first salaried employee, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_ba6a677de8",
+      "user_situation": "freelancer with unstable income",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a freelancer with unstable income, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_25efcd6ac0",
+      "user_situation": "married household planner",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a married household planner, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_5171e70fdc",
+      "user_situation": "parent planning education",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a parent planning education, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_82ffa24339",
+      "user_situation": "metro renter with high expenses",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a metro renter with high expenses, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_1d3ab7f807",
+      "user_situation": "small-town saver",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a small-town saver, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_3bd252e130",
+      "user_situation": "new investor after watching social media",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a new investor after watching social media, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_6ae48096bf",
+      "user_situation": "user with credit card rollover",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with credit card rollover, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_ff87ef3de1",
+      "user_situation": "user preparing for a large purchase",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user preparing for a large purchase, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_6bb499e6d4",
+      "user_situation": "salary hike user",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a salary hike user, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_769751c84e",
+      "user_situation": "user afraid of market crash",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user afraid of market crash, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_44c5d1cb45",
+      "user_situation": "user chasing high returns",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user chasing high returns, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_a8d813d8df",
+      "user_situation": "user with no emergency fund",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with no emergency fund, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_9a20ed15d8",
+      "user_situation": "user confused between FD and SIP",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user confused between FD and SIP, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_4610fd200b",
+      "user_situation": "user deciding insurance vs investment",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user deciding insurance vs investment, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_521cd4aea2",
+      "user_situation": "user with multiple goals",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user with multiple goals, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    },
+    {
+      "premium_case_id": "premcase_dd0ca779c5",
+      "user_situation": "user who spends through UPI without tracking",
+      "diagnosis": "The tool should first identify the user's real constraint: cash flow, debt, lack of knowledge, emotional pressure, family responsibility, or goal confusion. The answer should not jump directly to investment products.",
+      "deep_guidance": [
+        "Explain the financial priority in plain English.",
+        "Separate urgent safety from long-term growth.",
+        "Show what the user should do this week, this month, and this quarter.",
+        "Mention what not to do, because beginners often lose money through avoidable mistakes.",
+        "Give confidence without pretending that money problems disappear quickly."
+      ],
+      "sample_output": "For a user who spends through UPI without tracking, the best answer is not a generic investment tip. The tool should say: first protect monthly stability, then create a small emergency buffer, then choose a goal-based route. If high-interest debt exists, repayment may beat investing. If income is unstable, liquidity matters more than return. If the time horizon is long and basics are stable, gradual diversified investing can be considered.",
+      "premium_reason": "This case adds depth by adapting advice to real human context rather than giving one-size-fits-all finance content."
+    }
+  ],
+  "advanced_clarity_layers": {
+    "first_view": "One clear answer in 5–7 lines so the user is not overwhelmed.",
+    "deep_view": "Detailed reasoning, trade-offs, warnings, and alternatives.",
+    "action_view": "Concrete steps for 7 days, 30 days, 90 days, and 12 months.",
+    "review_view": "How the user should review progress without obsessing daily."
+  }
+}

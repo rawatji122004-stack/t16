@@ -1,0 +1,1722 @@
+{
+  "tool_id": "money_tool_01",
+  "tool_name": "Money Health Check",
+  "version": "free",
+  "purpose": "Diagnose a user's current money situation and convert confusion into a clear financial starting point.",
+  "ideal_user": "Students, first earners, job seekers, workers, families, freelancers, and anyone who feels lost about money.",
+  "input_fields": [
+    "monthly_income",
+    "fixed_expenses",
+    "variable_expenses",
+    "debt_payments",
+    "current_savings",
+    "dependents",
+    "income_stability",
+    "financial_goal"
+  ],
+  "output_sections": [
+    "financial_health_score",
+    "red_flags",
+    "priority_order",
+    "first_30_days",
+    "next_90_days",
+    "safe_next_step"
+  ],
+  "scoring_model": {
+    "cash_flow_control": 25,
+    "emergency_readiness": 20,
+    "debt_safety": 20,
+    "protection_basics": 15,
+    "investment_readiness": 10,
+    "goal_clarity": 10
+  },
+  "core_framework": "Stability before growth: track income, control leaks, avoid dangerous debt, build emergency money, then invest gradually.",
+  "scenarios": [
+    {
+      "scenario_id": "mhc_0c0d5dce77",
+      "income_bracket": "₹0–₹10,000",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "survival and stability",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the avoid new debt, track every rupee principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹0–₹10,000, the priority is survival and stability. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "avoid new debt",
+          "track every rupee",
+          "build tiny emergency buffer",
+          "use safest instruments first"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_9bda73b84b",
+      "income_bracket": "₹0–₹10,000",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "survival and stability",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the avoid new debt, track every rupee principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹0–₹10,000, the priority is survival and stability. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "avoid new debt",
+          "track every rupee",
+          "build tiny emergency buffer",
+          "use safest instruments first"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_96c4aacddb",
+      "income_bracket": "₹0–₹10,000",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "survival and stability",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the avoid new debt, track every rupee principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹0–₹10,000, the priority is survival and stability. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "avoid new debt",
+          "track every rupee",
+          "build tiny emergency buffer",
+          "use safest instruments first"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_a39413390c",
+      "income_bracket": "₹0–₹10,000",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "survival and stability",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the avoid new debt, track every rupee principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹0–₹10,000, the priority is survival and stability. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "avoid new debt",
+          "track every rupee",
+          "build tiny emergency buffer",
+          "use safest instruments first"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_31a6fcc601",
+      "income_bracket": "₹10,001–₹20,000",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "basic control and habit building",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the separate needs and wants, start micro-saving principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹10,001–₹20,000, the priority is basic control and habit building. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "separate needs and wants",
+          "start micro-saving",
+          "avoid lifestyle EMI",
+          "learn bank products"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_ff1db62da4",
+      "income_bracket": "₹10,001–₹20,000",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "basic control and habit building",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the separate needs and wants, start micro-saving principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹10,001–₹20,000, the priority is basic control and habit building. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "separate needs and wants",
+          "start micro-saving",
+          "avoid lifestyle EMI",
+          "learn bank products"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_d038f521e1",
+      "income_bracket": "₹10,001–₹20,000",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "basic control and habit building",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the separate needs and wants, start micro-saving principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹10,001–₹20,000, the priority is basic control and habit building. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "separate needs and wants",
+          "start micro-saving",
+          "avoid lifestyle EMI",
+          "learn bank products"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_a2e6e3c16d",
+      "income_bracket": "₹10,001–₹20,000",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "basic control and habit building",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the separate needs and wants, start micro-saving principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹10,001–₹20,000, the priority is basic control and habit building. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "separate needs and wants",
+          "start micro-saving",
+          "avoid lifestyle EMI",
+          "learn bank products"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_b74ffab812",
+      "income_bracket": "₹20,001–₹35,000",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "structured savings and beginner investing",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the build emergency fund, start small SIP if stable principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹20,001–₹35,000, the priority is structured savings and beginner investing. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "build emergency fund",
+          "start small SIP if stable",
+          "protect family basics",
+          "set first goals"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_49448656ba",
+      "income_bracket": "₹20,001–₹35,000",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "structured savings and beginner investing",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the build emergency fund, start small SIP if stable principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹20,001–₹35,000, the priority is structured savings and beginner investing. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "build emergency fund",
+          "start small SIP if stable",
+          "protect family basics",
+          "set first goals"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_4c045ff38f",
+      "income_bracket": "₹20,001–₹35,000",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "structured savings and beginner investing",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the build emergency fund, start small SIP if stable principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹20,001–₹35,000, the priority is structured savings and beginner investing. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "build emergency fund",
+          "start small SIP if stable",
+          "protect family basics",
+          "set first goals"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_ea57d2d393",
+      "income_bracket": "₹20,001–₹35,000",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "structured savings and beginner investing",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the build emergency fund, start small SIP if stable principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹20,001–₹35,000, the priority is structured savings and beginner investing. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "build emergency fund",
+          "start small SIP if stable",
+          "protect family basics",
+          "set first goals"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_9858085b79",
+      "income_bracket": "₹35,001–₹60,000",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "growth with protection",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the increase savings rate, add insurance review principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹35,001–₹60,000, the priority is growth with protection. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "increase savings rate",
+          "add insurance review",
+          "goal-based investing",
+          "control upgrades"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_8b0d9da7e8",
+      "income_bracket": "₹35,001–₹60,000",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "growth with protection",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the increase savings rate, add insurance review principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹35,001–₹60,000, the priority is growth with protection. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "increase savings rate",
+          "add insurance review",
+          "goal-based investing",
+          "control upgrades"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_8172c1f0cc",
+      "income_bracket": "₹35,001–₹60,000",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "growth with protection",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the increase savings rate, add insurance review principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹35,001–₹60,000, the priority is growth with protection. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "increase savings rate",
+          "add insurance review",
+          "goal-based investing",
+          "control upgrades"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_0460a7c258",
+      "income_bracket": "₹35,001–₹60,000",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "growth with protection",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the increase savings rate, add insurance review principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹35,001–₹60,000, the priority is growth with protection. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "increase savings rate",
+          "add insurance review",
+          "goal-based investing",
+          "control upgrades"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_62daee7d07",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "optimization and wealth compounding",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the asset allocation, tax planning basics principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹60,001–₹1,00,000, the priority is optimization and wealth compounding. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "asset allocation",
+          "tax planning basics",
+          "avoid over-diversification",
+          "increase equity exposure gradually"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_a81f0a877c",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "optimization and wealth compounding",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the asset allocation, tax planning basics principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹60,001–₹1,00,000, the priority is optimization and wealth compounding. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "asset allocation",
+          "tax planning basics",
+          "avoid over-diversification",
+          "increase equity exposure gradually"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_ad3bee6102",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "optimization and wealth compounding",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the asset allocation, tax planning basics principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹60,001–₹1,00,000, the priority is optimization and wealth compounding. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "asset allocation",
+          "tax planning basics",
+          "avoid over-diversification",
+          "increase equity exposure gradually"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_5fa3c93651",
+      "income_bracket": "₹60,001–₹1,00,000",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "optimization and wealth compounding",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the asset allocation, tax planning basics principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹60,001–₹1,00,000, the priority is optimization and wealth compounding. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "asset allocation",
+          "tax planning basics",
+          "avoid over-diversification",
+          "increase equity exposure gradually"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_1c15e71666",
+      "income_bracket": "₹1,00,000+",
+      "profile": "first_salary_earner",
+      "profile_description": "A person earning their first regular income with low savings confidence.",
+      "stage_label": "advanced planning and long-term wealth",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the portfolio review, tax efficiency principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹1,00,000+, the priority is advanced planning and long-term wealth. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "portfolio review",
+          "tax efficiency",
+          "goal buckets",
+          "risk management"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_d30188705f",
+      "income_bracket": "₹1,00,000+",
+      "profile": "family_supporter",
+      "profile_description": "A person supporting parents, siblings, rent, or household expenses.",
+      "stage_label": "advanced planning and long-term wealth",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the portfolio review, tax efficiency principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹1,00,000+, the priority is advanced planning and long-term wealth. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "portfolio review",
+          "tax efficiency",
+          "goal buckets",
+          "risk management"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_4799bc0421",
+      "income_bracket": "₹1,00,000+",
+      "profile": "debt_stressed",
+      "profile_description": "A person carrying credit card, personal loan, or app loan pressure.",
+      "stage_label": "advanced planning and long-term wealth",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the portfolio review, tax efficiency principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹1,00,000+, the priority is advanced planning and long-term wealth. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "portfolio review",
+          "tax efficiency",
+          "goal buckets",
+          "risk management"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    },
+    {
+      "scenario_id": "mhc_93deaf324d",
+      "income_bracket": "₹1,00,000+",
+      "profile": "beginner_investor",
+      "profile_description": "A person who has heard about SIP and stocks but does not know where to start.",
+      "stage_label": "advanced planning and long-term wealth",
+      "financial_score_logic": {
+        "cash_flow": "Score high when income is tracked, fixed expenses are below control limits, and monthly balance is positive.",
+        "emergency_readiness": "Score high when the user can survive at least one month without borrowing; premium depth adds 3, 6, and 12 month targets.",
+        "debt_pressure": "Score low when EMI plus informal borrowing consumes a large part of income or when credit card dues roll over.",
+        "protection": "Score high when health insurance, nominee details, and basic family risk protection are understood.",
+        "growth_readiness": "Score high only after emergency buffer and debt control are stable."
+      },
+      "red_flags": [
+        "Borrowing for normal monthly expenses",
+        "Using credit card minimum payment as a habit",
+        "Investing before clearing high-interest debt",
+        "No separate savings account or emergency bucket",
+        "Confusing trading with investing"
+      ],
+      "first_30_days": [
+        "Write all fixed expenses and unavoidable family commitments.",
+        "Separate needs, wants, debt payments, and savings into four visible buckets.",
+        "Stop one avoidable leak immediately, even if the amount is small.",
+        "Create a starter emergency buffer before chasing returns."
+      ],
+      "next_90_days": [
+        "Use the portfolio review, tax efficiency principle for this income level.",
+        "Set one realistic money rule that can survive bad months.",
+        "Review debt cost before starting any new investment.",
+        "Build financial confidence through repeatable habits, not motivation."
+      ],
+      "clear_output": {
+        "beginner_message": "At ₹1,00,000+, the priority is advanced planning and long-term wealth. The user should not feel ashamed; the goal is control first, growth second.",
+        "recommended_focus": [
+          "portfolio review",
+          "tax efficiency",
+          "goal buckets",
+          "risk management"
+        ],
+        "avoid_now": [
+          "random stock tips",
+          "loan apps",
+          "high-risk trading",
+          "guaranteed return schemes"
+        ],
+        "upgrade_signal": "Move to investing only when bills are stable, debt is under control, and emergency savings has started."
+      }
+    }
+  ],
+  "free_scope": "Covers the main mass-market situations clearly without overwhelming the user.",
+  "compliance": {
+    "safety_note": "This tool provides financial education and planning frameworks, not personalized investment, tax, legal, or securities advice. Users should verify details with regulated professionals before making major decisions.",
+    "no_claims": [
+      "No guaranteed returns",
+      "No buy/sell calls",
+      "No promise of job, wealth, profit, or market performance",
+      "No replacement for a qualified financial adviser"
+    ]
+  },
+  "deep_content_library": [
+    {
+      "module_id": "lib_6dbb360785",
+      "topic": "income tracking",
+      "why_it_matters": "Income Tracking matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, income tracking should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for income tracking.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that income tracking is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_d31d9046da",
+      "topic": "expense leak audit",
+      "why_it_matters": "Expense Leak Audit matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, expense leak audit should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for expense leak audit.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that expense leak audit is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_7bcc4c37de",
+      "topic": "family support planning",
+      "why_it_matters": "Family Support Planning matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, family support planning should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for family support planning.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that family support planning is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_276d3b9889",
+      "topic": "emergency fund building",
+      "why_it_matters": "Emergency Fund Building matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, emergency fund building should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for emergency fund building.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that emergency fund building is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_60468b9804",
+      "topic": "debt safety",
+      "why_it_matters": "Debt Safety matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, debt safety should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for debt safety.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that debt safety is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_d93a1e209f",
+      "topic": "bank account separation",
+      "why_it_matters": "Bank Account Separation matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, bank account separation should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for bank account separation.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that bank account separation is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_c845c36ff5",
+      "topic": "UPI spending control",
+      "why_it_matters": "Upi Spending Control matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, UPI spending control should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for UPI spending control.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that UPI spending control is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_bc13a85606",
+      "topic": "financial goal setting",
+      "why_it_matters": "Financial Goal Setting matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, financial goal setting should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for financial goal setting.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that financial goal setting is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_f9fef414df",
+      "topic": "risk capacity",
+      "why_it_matters": "Risk Capacity matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, risk capacity should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for risk capacity.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that risk capacity is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_83d26f23c9",
+      "topic": "investment basics",
+      "why_it_matters": "Investment Basics matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, investment basics should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for investment basics.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that investment basics is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_98ddbed05d",
+      "topic": "insurance awareness",
+      "why_it_matters": "Insurance Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, insurance awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for insurance awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that insurance awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    },
+    {
+      "module_id": "lib_5ba21a0913",
+      "topic": "tax awareness",
+      "why_it_matters": "Tax Awareness matters because a user cannot build wealth on confusion. This module turns the concept into a visible, repeatable money behavior.",
+      "beginner_explanation": "For a beginner, tax awareness should be explained without jargon. The user should know what to check, why it matters, and what action to take this month.",
+      "practical_steps": [
+        "Identify the user's current status for tax awareness.",
+        "Convert the topic into one measurable monthly action.",
+        "Remove shame and focus on the next controllable step.",
+        "Review progress once per month instead of reacting daily."
+      ],
+      "example_user_situation": "A user may feel that tax awareness is complicated, but the tool should simplify it into a small decision that can be followed even on a low income.",
+      "mistakes_to_avoid": [
+        "Overcomplicating the advice",
+        "Giving return promises",
+        "Ignoring income level",
+        "Ignoring debt and family pressure",
+        "Making the user feel foolish"
+      ],
+      "quality_standard": "The output must feel like a practical financial coach: calm, direct, safe, and useful."
+    }
+  ],
+  "plain_english_templates": [
+    {
+      "template_id": "tpl_733809028a",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_1d6d9ea1b1",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_d5860832fc",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0993332bb0",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_ef534fda7e",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_b6135d1b8a",
+      "situation": "wants to buy a phone on EMI",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_45db675294",
+      "situation": "wants to start investing with ₹500",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_061fc25475",
+      "situation": "irregular freelance income",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_681cbbd8f6",
+      "situation": "received salary hike",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_9456a50e2b",
+      "situation": "market crash fear",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_e9b127119d",
+      "situation": "low income and no savings",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_59f86329f7",
+      "situation": "salary comes but disappears",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_0928392a8c",
+      "situation": "family support pressure",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_58126f4870",
+      "situation": "first SIP confusion",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    },
+    {
+      "template_id": "tpl_c85383a6fb",
+      "situation": "credit card stress",
+      "coach_response": "Start with control, not perfection. Write income, fixed expenses, debt, and minimum savings target. If the user can save only a small amount, that still counts because the habit is being built. Avoid risky investments until short-term needs and high-interest debt are under control. The next step should be specific, small, and repeatable.",
+      "action_items": [
+        "Choose one number to track this month.",
+        "Separate spending and savings mentally or in different accounts.",
+        "Avoid one avoidable expense leak.",
+        "Review once at month-end."
+      ],
+      "tone_rule": "Direct, respectful, non-shaming, and simple."
+    }
+  ],
+  "quality_rules": {
+    "clarity": "Every output should be understandable by a user with no finance background.",
+    "depth": "The tool should include enough context to feel complete, but it should not dump unnecessary theory.",
+    "safety": "Avoid specific securities recommendations, guaranteed returns, and pressure-based investing.",
+    "local_relevance": "Use India-friendly examples such as salary, rent, family support, UPI spending, EMI, FD, RD, PPF, EPF, SIP, and mutual funds.",
+    "non_confusing_structure": "Give a first-view summary, then deeper explanation, then action steps."
+  },
+  "example_outputs": [
+    {
+      "income": "₹10,000",
+      "first_view_summary": "For a user earning ₹10,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹15,000",
+      "first_view_summary": "For a user earning ₹15,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹25,000",
+      "first_view_summary": "For a user earning ₹25,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹50,000",
+      "first_view_summary": "For a user earning ₹50,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    },
+    {
+      "income": "₹1,00,000",
+      "first_view_summary": "For a user earning ₹1,00,000, the first priority is to create control before chasing returns.",
+      "safe_next_step": "Track expenses, avoid new debt, create or strengthen emergency savings, then move gradually toward goals and investing.",
+      "do_not_do": [
+        "Do not borrow for lifestyle upgrades.",
+        "Do not invest based on fear of missing out.",
+        "Do not trust guaranteed high-return claims."
+      ],
+      "good_result": "The user knows exactly what to do this month without feeling overwhelmed."
+    }
+  ]
+}
